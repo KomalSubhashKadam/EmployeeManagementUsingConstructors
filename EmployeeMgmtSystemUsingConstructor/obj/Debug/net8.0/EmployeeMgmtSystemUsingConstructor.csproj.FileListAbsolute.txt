@@ -1,0 +1,15 @@
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\bin\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.exe
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\bin\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.deps.json
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\bin\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.runtimeconfig.json
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\bin\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.dll
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\bin\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.pdb
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.AssemblyInfoInputs.cache
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.AssemblyInfo.cs
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.csproj.CoreCompileInputs.cache
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.sourcelink.json
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.dll
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\refint\EmployeeMgmtSystemUsingConstructor.dll
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.pdb
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\EmployeeMgmtSystemUsingConstructor.genruntimeconfig.cache
+C:\Users\KOMAL\Desktop\C# Learning\C-Learning\EmployeeMgmtSystemUsingConstructor\EmployeeMgmtSystemUsingConstructor\obj\Debug\net8.0\ref\EmployeeMgmtSystemUsingConstructor.dll
